@@ -1,0 +1,53 @@
+===== SimCLR 预训练日志 =====
+时间: 2026-06-30 11:56:19
+数据量: 2000, batch_size: 64, epochs: 10, lr: 0.001, temperature: 0.5
+==================================================
+加载预训练数据集 (2000 张图片)...
+数据集大小: 2000, 批次数: 32
+
+开始预训练: epochs=10, batch_size=64, lr=0.001
+--------------------------------------------------
+  Epoch 1, Batch 10/32, Loss: 3.6393
+  Epoch 1, Batch 20/32, Loss: 3.3582
+  Epoch 1, Batch 30/32, Loss: 3.3105
+Epoch 1/10, Average Loss: 3.4472
+  Epoch 2, Batch 10/32, Loss: 3.2025
+  Epoch 2, Batch 20/32, Loss: 3.1783
+  Epoch 2, Batch 30/32, Loss: 3.0677
+Epoch 2/10, Average Loss: 3.1011
+  Epoch 3, Batch 10/32, Loss: 3.1352
+  Epoch 3, Batch 20/32, Loss: 3.1478
+  Epoch 3, Batch 30/32, Loss: 2.9570
+Epoch 3/10, Average Loss: 2.9979
+  Epoch 4, Batch 10/32, Loss: 2.9309
+  Epoch 4, Batch 20/32, Loss: 2.8731
+  Epoch 4, Batch 30/32, Loss: 2.9008
+Epoch 4/10, Average Loss: 2.8893
+  Epoch 5, Batch 10/32, Loss: 2.9298
+  Epoch 5, Batch 20/32, Loss: 2.9051
+  Epoch 5, Batch 30/32, Loss: 2.8359
+Epoch 5/10, Average Loss: 2.8289
+  Epoch 6, Batch 10/32, Loss: 2.7942
+  Epoch 6, Batch 20/32, Loss: 2.8271
+  Epoch 6, Batch 30/32, Loss: 2.7633
+Epoch 6/10, Average Loss: 2.7687
+  Epoch 7, Batch 10/32, Loss: 2.7588
+  Epoch 7, Batch 20/32, Loss: 2.7613
+  Epoch 7, Batch 30/32, Loss: 2.8157
+Epoch 7/10, Average Loss: 2.7496
+  Epoch 8, Batch 10/32, Loss: 2.7281
+  Epoch 8, Batch 20/32, Loss: 2.7269
+  Epoch 8, Batch 30/32, Loss: 2.7896
+Epoch 8/10, Average Loss: 2.7356
+  Epoch 9, Batch 10/32, Loss: 2.7154
+  Epoch 9, Batch 20/32, Loss: 2.7350
+  Epoch 9, Batch 30/32, Loss: 2.7678
+Epoch 9/10, Average Loss: 2.7112
+  Epoch 10, Batch 10/32, Loss: 2.7407
+  Epoch 10, Batch 20/32, Loss: 2.7791
+  Epoch 10, Batch 30/32, Loss: 2.6913
+Epoch 10/10, Average Loss: 2.6858
+--------------------------------------------------
+预训练完成!
+模型已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/results\encoder_pretrain.pth
+日志已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/logs\pretrain_20260630_115619.txt

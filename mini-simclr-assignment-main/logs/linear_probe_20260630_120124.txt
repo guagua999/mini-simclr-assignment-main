@@ -1,0 +1,28 @@
+===== Linear Probe 日志 =====
+时间: 2026-06-30 12:01:24
+训练数据: 2000, 测试数据: 1000, epochs: 6, lr: 0.001
+==================================================
+加载数据: 训练集 2000 张, 测试集 1000 张...
+训练批次数: 32, 测试批次数: 16
+
+加载预训练 encoder...
+Encoder 已冻结
+
+开始 Linear Probe 训练: epochs=6
+--------------------------------------------------
+Epoch 1/6, Loss: 2.1878, Acc: 18.20%
+Epoch 2/6, Loss: 1.9476, Acc: 29.60%
+Epoch 3/6, Loss: 1.8510, Acc: 33.65%
+Epoch 4/6, Loss: 1.7956, Acc: 35.80%
+Epoch 5/6, Loss: 1.7675, Acc: 36.55%
+Epoch 6/6, Loss: 1.7457, Acc: 36.40%
+--------------------------------------------------
+Linear Probe 训练完成!
+
+在测试集上评估...
+测试集准确率: 36.40%
+结果已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/results\linear_probe_result.pth
+结果摘要已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/results\results_summary.txt
+Loss 曲线已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/report\loss_curve.png
+Accuracy 曲线已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/report\accuracy_curve.png
+日志已保存到: C:/Users/16011/Desktop/mini-simclr-assignment-main/mini-simclr-assignment-main/logs\linear_probe_20260630_120124.txt
